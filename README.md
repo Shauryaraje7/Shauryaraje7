@@ -17,11 +17,10 @@
 
 I'm a developer passionate about building impactful software, scalable web applications, and AI-driven solutions.
 
-- 🔭 **Currently building:** A personalized streaming platform, developer portfolio, and Sentiment Analysis tools in Python
+- 🔭 **Currently building:** A personalized streaming platform, [developer portfolio](https://github.com/Shauryaraje7/My-Portfolio), and Sentiment Analysis tools in Python
 - 🧠 **Exploring:** Artificial Intelligence, Machine Learning, and modern full-stack architectures
 - 💼 **Open to:** Freelance projects and collaborative software development
 - 📫 **Reach me at:** [shauryarajeyadav@gmail.com](mailto:shauryarajeyadav@gmail.com)
-- 🌐 **Links:** [Portfolio](YOUR_PORTFOLIO_URL) · [Resume / CV](YOUR_CV_URL)
 
 ---
 
