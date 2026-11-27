@@ -1,51 +1,116 @@
-### Hey , I'm  Shauryaraje Yadav
 
-<a href="https://www.linkedin.com/in/shauryaraje/">
-  <img align="left" alt="Vishal's LinkdeIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />
-</a>
-<a href="https://github.com/vishalkumarojha">
-  <img align="left" alt="Kaggle" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/github.svg" />
-</a>
-<a href="https://www.instagram.com/shauryaraje_yadav/">
-  <img align="left" alt="Vishal's Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />
-</a>
+<h1 align="center">Hey, I'm Shauryaraje Yadav 👋</h1>
 
-<br />
-<br />
+<h3 align="center">
+  Software Developer | Full-Stack & Backend Engineering
+</h3>
 
-Hi there, I'm **Shauryaraje Yadav**, I'm a 2nd-year student at **VIT University, Bhopal**, passionate about leveraging technology to create impactful solutions.  
-
-
-  <img align="centre" alt="GIF" src="https://media.licdn.com/dms/image/v2/D4D16AQF3ZLXw5mUGFw/profile-displaybackgroundimage-shrink_350_1400/profile-displaybackgroundimage-shrink_350_1400/0/1718182520246?e=1733356800&v=beta&t=6PFKawdpIpTTwdCqj4uPHSU6DZvlF11hEuTOZ2zdcmo" />
-
-
-**Talking about Personal Stuffs:**
-
-- 👨🏽‍💻 I’m currently an student at **VIT University, Bhopal** with [Portfolio]((https://vishalkumarojha.github.io/portfolio-VishalOjha/)) working on Personalised Streaming Site projects;
-- 🌱 I’m currently learning Artificial Intelligance ; 
-- 🤔 My interests are in Free-Lancing;
-- 🌱 I’m currently Working on Projects **Portfolio & Sentimantal Anlaysis using Python** ; 
-- 💼 I’m pursuing a B.Tech CSE (Core);
-- 📫 Please email via shauryarajeyadav@gmail.com to reach me;
-- 📝 See my [Curriculum Vitae](() to get more info.
-
-
-
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![GithubPages](https://img.shields.io/badge/github%20pages-121013?style=for-the-badge&logo=github&logoColor=white) ![PythonAnywhere](https://img.shields.io/badge/pythonanywhere-%232F9FD7.svg?style=for-the-badge&logo=pythonanywhere&logoColor=151515) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Dribbble](https://img.shields.io/badge/Dribbble-EA4C89?style=for-the-badge&logo=dribbble&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Shauryaraje7&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=Shauryaraje7&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Shauryaraje7&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Shauryaraje7&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Shauryaraje7&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
-
+<p align="center">
+  <a href="https://www.linkedin.com/in/shauryaraje/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/Shauryaraje7">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.instagram.com/shauryaraje_yadav/">
+    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+  <a href="mailto:shauryaraje@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Shauryaraje7&icon=0&color=0)](https://visitcount.itsvg.in)
 
+## 👨‍💻 About Me
+
+I'm **Shauryaraje Yadav**, a Software Developer and Computer Science undergraduate at **VIT Bhopal University**.
+
+I enjoy building software that solves real-world problems — from scalable backend systems and full-stack applications to modern mobile experiences.
+
+My focus is on writing maintainable code, designing reliable architectures, and turning ideas into production-ready products.
+
+- 💼 Working on real-world software development projects.
+- ⚙️ Interested in Backend Engineering, System Design & Cloud Infrastructure.
+- 🚀 Building web applications, APIs and mobile experiences.
+- 🌱 Continuously exploring new technologies and engineering practices.
+- 🎓 B.Tech in Computer Science & Engineering — VIT Bhopal.
+- 📫 Reach me at: **shauryaraje@gmail.com**
+
+---
+
+## 🛠️ Tech Stack & Tools
+
+### Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=typescript,javascript,python,java,cpp,c" />
+</p>
+
+### Frontend & Mobile
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,bootstrap,flutter,dart" />
+</p>
+
+### Backend & Databases
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,django,flask,postgres,mongodb,firebase,redis" />
+</p>
+
+### Cloud, DevOps & Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,docker,git,github,gitlab,linux,postman,figma,vercel" />
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+A few projects and engineering initiatives I've been involved in:
+
+| Project | Description |
+|---|---|
+| **LivinVita** | Mobile application focused on verified relationship matching and engagement. |
+| **Chalkmore** | School ERP platform and mobile application. |
+| **Saramedico** | Medical AI SaaS platform with modern backend and data infrastructure. |
+| **Carelixy** | Healthcare-focused software platform. |
+
+*More projects and repositories are available on my GitHub.*
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Shauryaraje7&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Shauryaraje7&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shauryaraje7&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## 🏆 GitHub Achievements
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Shauryaraje7&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8" />
+</p>
+
+---
+
+## 📈 Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Shauryaraje7&theme=tokyo-night&hide_border=true" width="100%" />
+</p>
+
+---
+
+<p align="center">
+  <i>"Building things, solving problems, and getting better every day."</i>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Shauryaraje7&label=Profile%20Views&color=blueviolet&style=flat" />
+</p>
